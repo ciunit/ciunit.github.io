@@ -22,7 +22,7 @@ between fraction of electricity demand satisfied and the amounts of wind, solar,
 electricity storage capacity deployed.
 
 [M.R. Shaner, S.J. Davis, N.S. Lewis and K. Caldeira. *Geophysical constraints on the reliability of solar and wind power in the United States.* **Energy & Environmental Science** (2018).](../publications/shaner-2018-us-reliability.html)
-(Please [email](mailto:ken@CIunit.org) for a copy if you can't get through the paywall.)
+(Please [email](mailto:ken@CIUnit.org) for a copy if you can't get through the paywall.)
 
 Our main conclusion is that geophysically-forced variability in wind and solar generation
 means that the amount of electricity demand satisfied using wind and solar resources is
@@ -85,7 +85,7 @@ toy model in the
 our paper. And all of our input data is from publicly available sources. So you don't have to
 trust us. You can look at our code and see what we did. If you don't like our assumptions,
 modify the assumptions in our code and explore for yourself. (If you want the time series
-data that we used, [please feel free to request them from me](mailto:ken@CIunit.org).)
+data that we used, [please feel free to request them from me](mailto:ken@CIUnit.org).)
 
 Our key results are summarized in our Fig. 3:
 

@@ -1,6 +1,6 @@
 # ciunit.github.io
 
-Source repository for **[CIunit.org](https://ciunit.org)**, the public-facing
+Source repository for **[CIUnit.org](https://ciunit.org)**, the public-facing
 website of the **Conceptual Investigations Unit** — a research consortium,
 closely affiliated with the Stanford University Sustainable Solutions Lab,
 that develops conceptual frameworks, quantitative analyses, and
@@ -23,7 +23,7 @@ ciunit.github.io/
 ├── docs/                  # PUBLISHED SITE — this is what GitHub Pages serves
 │   ├── CNAME              #   custom domain (ciunit.org)
 │   ├── index.html         #   landing page
-│   ├── about.html         #   "What is CIunit.org?"
+│   ├── about.html         #   "What is CIUnit.org?"
 │   ├── what-we-do.html
 │   ├── who-we-are.html
 │   ├── ken-caldeira.html  #   bio page (linked from who-we-are.html)
@@ -166,14 +166,14 @@ of every page under `docs/`.
 
 - **View the dashboard:** sign in at <https://dash.cloudflare.com/> → **Analytics
   & Logs → Web Analytics**.
-- **Account:** Cloudflare, under **ken@CIunit.org**.
+- **Account:** Cloudflare, under **ken@CIUnit.org**.
 - Data only reflects visits to the live site (`ciunit.org`), not local previews,
   and can take up to an hour to appear after the first visits.
 
 ## Accounts & administration
 
-- **CIunit.org email addresses** (e.g. `ken@CIunit.org`, `lei@CIunit.org`,
-  `harry@CIunit.org`) are managed in **Google Workspace** at
+- **CIUnit.org email addresses** (e.g. `ken@CIUnit.org`, `lei@CIUnit.org`,
+  `harry@CIUnit.org`) are managed in **Google Workspace** at
   <https://workspace.google.com/dashboard>.
 - **GitHub:** the repo lives under the <https://github.com/ciunit> account,
-  whose admin login is **ken@CIunit.org**.
+  whose admin login is **ken@CIUnit.org**.

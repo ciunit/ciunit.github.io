@@ -122,7 +122,7 @@ the deployment of new, cleaner energy technologies.
 The result of our work was a study titled
 "[Evaluating relative benefits of different types of R&D for clean energy technologies](../publications/shayegh-2017-clean-energy-rd.html)",
 published in the journal Energy Policy. (Unfortunately, due to an oversight, our study ended
-up behind a paywall, but you can email me at [ken@CIunit.org](mailto:ken@CIunit.org) to request
+up behind a paywall, but you can email me at [ken@CIUnit.org](mailto:ken@CIUnit.org) to request
 a copy.)
 
 Our results indicate that, even if steady curve-following research produces results more

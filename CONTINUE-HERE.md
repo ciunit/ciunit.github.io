@@ -48,7 +48,7 @@ post-related warnings. `requirements.txt` gained `Markdown>=3.5`.
   left as DOIs. Two expired signed URLs (the ERL and Springer supplements) were
   dropped rather than shipped dead.
 - Ken's old `kcaldeira@carnegiescience.edu` address was replaced with
-  `ken@CIunit.org` in the two posts that offered a copy of a paywalled paper.
+  `ken@CIUnit.org` in the two posts that offered a copy of a paywalled paper.
 - WordPress `swatch-white` spacer images were dropped throughout.
 
 ## Figures re-extracted at higher resolution

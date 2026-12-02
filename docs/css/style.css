@@ -130,7 +130,7 @@ footer,
 }
 
 /* The domain is always set in the serif, even inside sans text: in a sans face
-   the capital I of "CIunit.org" is indistinguishable from a lower-case l. */
+   the capital I of "CIUnit.org" is indistinguishable from a lower-case l. */
 .domain {
   font-family: var(--serif);
 }

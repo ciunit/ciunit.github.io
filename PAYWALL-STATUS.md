@@ -1,6 +1,6 @@
 # Paywall status of the publication pages
 
-Which of the 120 publications with a page on CIunit.org a reader can reach for free, from
+Which of the 120 publications with a page on CIUnit.org a reader can reach for free, from
 Unpaywall (`oa_status`), re-checked for 116 of them on 2 September 2026; the two Zheng et al.
 pages added on 20 October 2026, and `duan-2022-free-solar` and
 `ruggles-2021-flexible-loads-hydrogen`, added on 29 October 2026, were checked when they were

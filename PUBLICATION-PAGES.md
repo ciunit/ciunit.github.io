@@ -1,6 +1,6 @@
 # How to add a publication page
 
-The procedure for the publications section of CIunit.org. `CLAUDE.md` holds the *writing*
+The procedure for the publications section of CIUnit.org. `CLAUDE.md` holds the *writing*
 conventions and the reasoning behind them; this file is the *mechanics*.
 
 Nothing under `docs/publications/`, `docs/topics/`, `docs/publications.html`, or
@@ -315,7 +315,7 @@ Keep covers out of `figures/`. `extract_figures.py` writes `figures/<id>.png`
 and `rebuild_figures.py` sweeps `figures/<id>.*` before every rebuild, so a
 cover living there would be deleted by the next figure rebuild, silently.
 
-**Reuse basis.** Every publication here has a CIunit author, so covers rest on
+**Reuse basis.** Every publication here has a CIUnit author, so covers rest on
 author reuse-on-own-website rights rather than on any Creative Commons licence
 the article also carries — recorded once in the `basis` block of
 `thumbnail-picks.json`. It is recorded there, not shown: the index used to print

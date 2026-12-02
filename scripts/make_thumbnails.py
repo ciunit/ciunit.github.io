@@ -21,7 +21,7 @@ rebuild — so a cover living there would be deleted by the next figure rebuild
 with no error anywhere.
 
 Reuse basis is recorded once in the picks file rather than per publication: every
-publication in this collection has a CIunit author, so the basis is identical for
+publication in this collection has a CIUnit author, so the basis is identical for
 all of them. See CLAUDE.md, "Publication pages and GEO".
 """
 import json

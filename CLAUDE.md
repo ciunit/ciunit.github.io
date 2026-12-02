@@ -35,12 +35,12 @@ generator is planned but not yet built.
 
 ## Conventions
 
-- **Naming:** use **"CIunit.org"** only for the website/domain/email
-  (`ken@CIunit.org`). The organization itself is **"Conceptual Investigations
+- **Naming:** use **"CIUnit.org"** only for the website/domain/email
+  (`ken@CIUnit.org`). The organization itself is **"Conceptual Investigations
   Unit"** everywhere else (titles, logo, prose).
-- **"CIunit.org" is always set in the serif:** wrap every visible occurrence in
-  `<span class="domain">CIunit.org</span>`, including inside email link text
-  (`ken@<span class="domain">CIunit.org</span>`). In a sans face the capital I
+- **"CIUnit.org" is always set in the serif:** wrap every visible occurrence in
+  `<span class="domain">CIUnit.org</span>`, including inside email link text
+  (`ken@<span class="domain">CIUnit.org</span>`). In a sans face the capital I
   reads as a lower-case l ("CLunit.org"). Not needed inside `<title>`, JSON-LD,
   `href`s, or post Markdown (already serif body text).
 - **Page structure:** every page is standalone HTML sharing an identical header
