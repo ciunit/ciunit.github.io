@@ -1,5 +1,6 @@
-/* Charis SIL (a free Charter) and Public Sans, self-hosted under docs/fonts/ so
-   visitors' browsers make no request to a font CDN. Licences sit beside them. */
+/* Charis SIL (a free Charter), self-hosted under docs/fonts/ so visitors'
+   browsers make no request to a font CDN. Its licence sits beside it. The sans
+   is Verdana, a system font, so it needs no @font-face. */
 @font-face {
   font-family: "Charis SIL";
   font-style: italic;
@@ -72,24 +73,6 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-@font-face {
-  font-family: "Public Sans";
-  font-style: normal;
-  font-weight: 400 700;
-  font-display: swap;
-  src: url("../fonts/PublicSans-Var-latin-ext.woff2") format("woff2");
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-
-@font-face {
-  font-family: "Public Sans";
-  font-style: normal;
-  font-weight: 400 700;
-  font-display: swap;
-  src: url("../fonts/PublicSans-Var-latin.woff2") format("woff2");
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-
 :root {
   --bg: #f5f6f7;
   --bg-dark: #ebeef1;
@@ -99,7 +82,10 @@
   --accent: #1f4a7c;
   --accent-soft: #e3ebf6;
   --serif: "Charis SIL", Charter, "Bitstream Charter", "Sitka Text", Cambria, serif;
-  --sans: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  /* Verdana is chosen partly because its capital I carries crossbars, so
+     "CIUnit.org" cannot be misread as "CLunit.org" in interface text. DejaVu Sans
+     is Verdana's nearest relative on Linux, where Verdana is rarely installed. */
+  --sans: Verdana, "DejaVu Sans", "Bitstream Vera Sans", Geneva, sans-serif;
 }
 
 * {
@@ -129,12 +115,6 @@ footer,
   font-family: var(--sans);
 }
 
-/* The domain is always set in the serif, even inside sans text: in a sans face
-   the capital I of "CIUnit.org" is indistinguishable from a lower-case l. */
-.domain {
-  font-family: var(--serif);
-}
-
 a {
   color: inherit;
 }
@@ -157,17 +137,27 @@ header {
   align-items: center;
 }
 
+/* Verdana is wide, so the nav is set a size smaller than the Public Sans it
+   replaced, and no label may break inside itself: when the bar runs out of room,
+   whole links move to the next line instead of "What is / CIUnit.org?". */
 .logo {
   text-decoration: none;
   font-weight: 650;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+  margin-right: 24px;
+}
+
+.nav-links {
+  text-align: right;
 }
 
 .nav-links a {
-  margin-left: 28px;
+  margin-left: 24px;
   text-decoration: none;
   color: var(--muted);
-  font-size: 0.95rem;
+  font-size: 0.85rem;
+  white-space: nowrap;
 }
 
 .nav-links a:hover {
@@ -308,7 +298,7 @@ h3 {
 
 /* Ordinary paragraphs under a page title (e.g. on about.html) are body prose at
    body size, so they keep a reading measure even though the title and lede don't. */
-.page-title > p:not(.lede) {
+.page-title > p:not(.lede):not(.pub-themes) {
   max-width: 820px;
 }
 
@@ -464,6 +454,12 @@ footer {
   color: var(--muted);
   font-size: 0.95rem;
   margin-top: 20px;
+}
+
+/* A theme name never splits across lines ("Solar / geoengineering"); the strip
+   breaks only at the separators between names. */
+.pub-themes a {
+  white-space: nowrap;
 }
 
 /* Scope note above the grid — this is a selection, not a complete list. */
@@ -751,6 +747,7 @@ footer {
 
   .nav-links {
     margin-top: 14px;
+    text-align: left;
   }
 
   .nav-links a {

@@ -38,11 +38,11 @@ generator is planned but not yet built.
 - **Naming:** use **"CIUnit.org"** only for the website/domain/email
   (`ken@CIUnit.org`). The organization itself is **"Conceptual Investigations
   Unit"** everywhere else (titles, logo, prose).
-- **"CIUnit.org" is always set in the serif:** wrap every visible occurrence in
-  `<span class="domain">CIUnit.org</span>`, including inside email link text
-  (`ken@<span class="domain">CIUnit.org</span>`). In a sans face the capital I
-  reads as a lower-case l ("CLunit.org"). Not needed inside `<title>`, JSON-LD,
-  `href`s, or post Markdown (already serif body text).
+- **Fonts:** reading text and headings are Charis SIL (serif, self-hosted);
+  interface text — nav, eyebrow labels, buttons, footer, citation lines,
+  bylines, captions — is Verdana (`--sans`). Verdana was chosen partly because
+  its capital I has crossbars: in most sans faces "CIUnit.org" reads as
+  "CLunit.org". Don't swap `--sans` for a face without a serifed I.
 - **Page structure:** every page is standalone HTML sharing an identical header
   `<nav>` and `<footer>`, with styling in `docs/css/style.css`. When adding a
   page, copy the header/footer from an existing page and add any new nav link to
