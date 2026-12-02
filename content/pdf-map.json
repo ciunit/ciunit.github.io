@@ -242,7 +242,7 @@
   },
   "10.2475/ajs.295.9.1077": {
    "files": [
-    "Caldeira_AJS1995_seafloor-basalt.pdf"
+    "Caldeira_AJS1995.pdf"
    ],
    "how": "filename",
    "id": "caldeira-1995-seafloor-alteration",
@@ -291,7 +291,7 @@
   },
   "10.1029/1999gl002364": {
    "files": [
-    "Caldeira-Rau_GRL2000_accel_weathering_carbonate.pdf"
+    "Caldeira_Rau_GRL_2000.pdf"
    ],
    "how": "filename",
    "id": "caldeira-2000-carbonate-dissolution",
@@ -540,7 +540,7 @@
   },
   "10.1016/s0921-8181(02)00195-9": {
    "files": [
-    "Govindasamy_etal_GPC2003.pdf"
+    "Govindasamy_etal_2003.pdf"
    ],
    "how": "title match",
    "id": "govindasamy-2003-quadrupled-co2",
@@ -564,8 +564,7 @@
   },
   "10.1126/science.1072357": {
    "files": [
-    "Hoffert-et-al_Science2002_AdvTechPaths.pdf",
-    "Hoffert_etal_Science2003.pdf"
+    "Hoffert_etal_Science2002.pdf"
    ],
    "how": "title match",
    "id": "hoffert-2002-advanced-technology-paths",
@@ -637,7 +636,7 @@
   },
   "10.1038/nature08133": {
    "files": [
-    "Pagani-et-al_Nature2009_terrestrial-plants-CO2-decline.pdf"
+    "Pagani_et_al_Nature2009.pdf"
    ],
    "how": "metadata",
    "id": "pagani-2009-terrestrial-plants-co2",
