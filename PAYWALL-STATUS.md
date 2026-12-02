@@ -26,10 +26,6 @@ re-check moved seven rows that were `bronze` on 14 August out of "Free to read":
 `duan-2018-fast-slow-geoengineering` to `closed`. Expect this to keep happening, and re-check
 before relying on any `bronze` row.
 
-One gap: `rugenstein-2019-longrunmip` is `bronze` with no copy in the Drive folder. Its PDF,
-`Rugenstein-et-al_BAMS2019_LongRunMIP.pdf`, was not in `pdfs/` or in "pdfs of my papers" when
-checked on 2026-10-20, so a copy has to be found or downloaded first.
-
 | Status | Meaning | Count |
 | --- | --- | --- |
 | `closed` | Paywalled | 54 |
@@ -151,7 +147,7 @@ checked on 2026-10-20, so a copy has to be found or downloaded first.
 | 2020 | [Effects of deep reductions in energy storage costs on highly reliable wind and solar electricity systems](docs/publications/tong-2020-storage-cost-reductions.html) | iScience | `gold` | cc-by | https://doi.org/10.1016/j.isci.2020.101484 | — |
 | 2020 | [Climate effects of China’s efforts to improve its air quality](docs/publications/zheng-2020-china-air-quality.html) | Environmental Research Letters | `gold` | cc-by | https://doi.org/10.1088/1748-9326/ab9e21 | — |
 | 2019 | [Climate system response to stratospheric sulfate aerosols: sensitivity to altitude of aerosol layer](docs/publications/krishnamohan-2019-aerosol-altitude.html) | Earth System Dynamics | `gold` | cc-by | https://doi.org/10.5194/esd-10-885-2019 | — |
-| 2019 | [LongRunMIP: Motivation and Design for a Large Collection of Millennial-Length AOGCM Simulations](docs/publications/rugenstein-2019-longrunmip.html) | Bulletin of the American Meteorological Society | `bronze` | — | https://doi.org/10.1175/bams-d-19-0068.1 | — |
+| 2019 | [LongRunMIP: Motivation and Design for a Large Collection of Millennial-Length AOGCM Simulations](docs/publications/rugenstein-2019-longrunmip.html) | Bulletin of the American Meteorological Society | `bronze` | — | https://doi.org/10.1175/bams-d-19-0068.1 | [PDF](https://drive.google.com/file/d/1suoRGXCSva1ebyfm4F7Dcc1PQ_3LVCRl/view) |
 | 2019 | [Induced energy-saving efficiency improvements amplify effectiveness of climate change mitigation](docs/publications/wang-2019-induced-efficiency.html) | Joule | `bronze` | — | https://doi.org/10.1016/j.joule.2019.07.024 | [PDF](https://drive.google.com/file/d/1R4oVO8r1v4EGeJIBTvODsg5Sr9zkJ3jU/view) |
 | 2018 | [Carbon dioxide addition to coral reef waters suppresses net community calcification](docs/publications/albright-2018-co2-addition-reef.html) | Nature | `hybrid` | cc-by | https://doi.org/10.1038/nature25968 | — |
 | 2018 | [Divergent global-scale temperature effects from identical aerosols emitted in different regions](docs/publications/persad-2018-regional-aerosol-emissions.html) | Nature Communications | `gold` | cc-by | https://www.nature.com/articles/s41467-018-05838-6.pdf | — |
@@ -173,4 +169,4 @@ checked on 2026-10-20, so a copy has to be found or downloaded first.
 | 2005 | [Ocean model predictions of chemistry changes from carbon dioxide emissions to the atmosphere and ocean](docs/publications/caldeira-2005-ocean-chemistry-predictions.html) | Journal of Geophysical Research - Oceans | `bronze` | — | https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/2004JC002671 | [PDF](https://drive.google.com/file/d/1x_6eRLL8LzgmmCMHfndLUXyIeBp6YUIk/view) |
 | 2003 | [Anthropogenic carbon and ocean pH](docs/publications/caldeira-2003-ocean-ph.html) | Nature | `bronze` | — | https://doi.org/10.1038/425365a | [PDF](https://drive.google.com/file/d/1_-aVEmIei37pn-A3_YJVuXG2QnEkVF2f/view) |
 | 1998 | [Sensitivity of simulated CFC-11 distributions in a global ocean model to the treatment of salt rejected during sea-ice formation](docs/publications/caldeira-1998-cfc11-salt-rejection.html) | Geophysical Research Letters | `bronze` | — | https://onlinelibrary.wiley.com/doi/pdfdirect/10.1029/98GL00336 | [PDF](https://drive.google.com/file/d/1EB518dwnQzmtuIup7pl2HFYpJgguNEML/view) |
-| 1997 | [Sensitivity of simulated salinity in a three-dimensional ocean model to upper ocean transport of salt from sea-ice formation](docs/publications/duffy-1997-sea-ice-salinity.html) | Geophysical Research Letters | `bronze` | — | https://doi.org/10.1029/97gl01294 | [PDF](https://drive.google.com/file/d/1d8MC0ko_hXI-3WLm2eATkxog0mhnrO8i/view) |
+| 1997 | [Sensitivity of simulated salinity in a three-dimensional ocean model to upper ocean transport of salt from sea-ice formation](docs/publications/duffy-1997-sea-ice-salinity.html) | Geophysical Research Letters | `bronze` | — | https://doi.org/10.1029/97gl01294 | [PDF](https://drive.google.com/file/d/1lLjXaOibZusO5pT9bM_xbpyBqqp2CRci/view) |
