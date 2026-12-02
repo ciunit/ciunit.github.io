@@ -43,6 +43,9 @@ generator is planned but not yet built.
   bylines, captions — is Verdana (`--sans`). Verdana was chosen partly because
   its capital I has crossbars: in most sans faces "CIUnit.org" reads as
   "CLunit.org". Don't swap `--sans` for a face without a serifed I.
+- **Text runs the full column width.** Titles, ledes, body prose, and key findings
+  are not capped narrower than `main` (1120px less padding). Early line breaks
+  were a reviewer complaint; don't add `max-width` to text blocks.
 - **Page structure:** every page is standalone HTML sharing an identical header
   `<nav>` and `<footer>`, with styling in `docs/css/style.css`. When adding a
   page, copy the header/footer from an existing page and add any new nav link to
